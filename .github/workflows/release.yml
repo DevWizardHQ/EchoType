@@ -9,9 +9,9 @@ permissions:
 
 jobs:
   release:
-    runs-on: macos-14
+    runs-on: macos-15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       # A STABLE signing identity (same cert every release) is what lets macOS
       # TCC permissions (Accessibility, Microphone) survive app updates —
